@@ -1,3 +1,3 @@
 # apnacollege-demo
 this is my 1st repo <br>
-Author - Kalpana Sharma
+Author - Kalpana Sharma (apna college)
